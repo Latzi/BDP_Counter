@@ -1,0 +1,19 @@
+<RCC>
+  <qresource prefix="icons">
+    <file>icons/9brains.png</file>
+    <file>icons/bread.png</file>
+    <file>icons/close_clicked.png</file>
+    <file>icons/close_normal.png</file>
+    <file>icons/maximize_clicked.png</file>
+    <file>icons/maximize_normal.png</file>
+    <file>icons/minimize_clicked.png</file>
+    <file>icons/minimize_normal.png</file>
+    <file>icons/alarm.png</file>
+    <file>icons/Logo.png</file>
+    <file>icons/software_logo.ico</file>
+  </qresource>
+  <qresource prefix="bk">
+    <file>bk/camera_not_found.png</file>
+    <file>bk/nine_brain.png</file>
+  </qresource>
+</RCC>

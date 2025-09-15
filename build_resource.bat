@@ -1,0 +1,1 @@
+pyrcc5 ./assets/resources.qrc -o ./resources_rc.py

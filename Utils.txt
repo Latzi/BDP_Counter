@@ -1,0 +1,7 @@
+
+======= Activate venv for creating ui.py files ==========
+cd "C:\Line 5 Oven Software v3" 
+.\venv\Scripts\Activate
+
+======== Create ui python files ================
+.\venv\Scripts\pyuic5.exe -x templates\main.ui -o templates\main.py

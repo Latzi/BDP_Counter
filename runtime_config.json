@@ -1,0 +1,23 @@
+{
+    "PLC_IP_ADDRESS": "10.10.10.31",
+    "DEFAULT_CAMERA_IP": "10.10.10.41",
+    "SOFTWARE_TITLE": "Pie Counter 1",
+    "DEBUG": false,
+    "USE_VIDEO": false,
+    "TEST_VIDEO": "C:\\\\Counter_Software v3\\\\DebugVideo\\\\Test1.mp4",
+    "WEIGHTS": "C:\\\\Counter_Software v3\\\\best.pt",
+    "YOLO_VERSION": 5,
+    "CAMERA_WIDTH": 928,
+    "CAMERA_HEIGHT": 928,
+    "CAMERA_PIXEL_FORMAT": "BGR8",
+    "CAMERA_FORCE_IP": true,
+    "CAMERA_EXPOSURE_TIME": 20000,
+    "CAMERA_EXPOSURE_AUTO": "On",
+    "CAMERA_SUBNET_MASK": "255.255.255.0",
+    "CAMERA_FRAME_RATE": 30,
+    "MM_PER_PIXEL": 0.28,
+    "MIN_SIZE_MM": 20.0,
+    "MAX_SIZE_MM": 30.0,
+    "log_to_console": true,
+    "log_file_size_mb": 1
+}

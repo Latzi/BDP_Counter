@@ -1,0 +1,13 @@
+Run this in PyCharm Terminal (which is equivalent of PowerShell)
+
+# 1) project root
+cd "C:\Users\dadpi\Documents\Line 5 Oven Software v3"
+
+# 2) activate env
+.\.venv\Scripts\activate
+
+# 3) make sure Nuitka is in the env (only once)
+pip install --upgrade nuitka
+
+# 4) build
+python build_project.py
